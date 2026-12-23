@@ -1,18 +1,18 @@
 # BooklyWorld
 
-**BooklyWorld** is an AI-powered language learning platform designed to help users improve their English through reading books, contextual translation, and intelligent vocabulary learning.
+**BooklyWorld** is an AI-powered language learning platform designed to help users improve their language skills through reading books, contextual translation, and intelligent vocabulary learning.
 
-The platform combines book processing, translation, AI-powered learning data generation, and real-time notifications in a distributed backend architecture.
-
-**Learn English through reading.**
+**Read. Translate. Learn.**
 
 ---
 
 ## Overview
 
-BooklyWorld provides an integrated environment for reading books and learning English vocabulary in context.
+BooklyWorld provides an integrated environment for reading books, translating content, and learning languages.
 
-Users can upload books, read their content, translate unfamiliar words and sentences, and save new vocabulary for further learning.
+Users can upload and read books, translate unfamiliar words and sentences, and save new vocabulary for further learning.
+
+The translation functionality supports flexible language combinations. Users can independently select the source language and the target language, allowing translation from any supported language into any other supported language.
 
 The platform goes beyond traditional translation by using AI to generate additional learning information for saved words, including meanings, parts of speech, contextual examples, and synonyms.
 
@@ -22,10 +22,11 @@ The goal is to make language learning more practical and engaging by combining r
 
 - **Book Management** — Upload and manage books in supported formats.
 - **Online Reading** — Read book content through a web-based reading interface.
-- **Contextual Translation** — Translate unfamiliar words and sentences using DeepL.
+- **Multilingual Translation** — Translate words and sentences between supported languages by selecting source and target languages.
 - **Vocabulary Management** — Save unfamiliar words and organize personal vocabulary.
-- **AI-Powered Learning** — Generate word meanings, definitions, examples, and synonyms.
+- **AI-Powered Learning** — Generate word meanings, definitions, usage examples, and synonyms.
 - **Multiple Word Meanings** — Support different meanings and parts of speech for the same word.
+- **Contextual Learning** — Generate learning information based on the context in which a word appears.
 - **Real-Time Notifications** — Receive updates about background operations without manually refreshing the application.
 
 ## System Architecture
@@ -91,6 +92,7 @@ The frontend is built with **React, TypeScript, and Vite**.
 
 It provides the user interface for:
 - Uploading and reading books.
+- Selecting source and target languages.
 - Translating words and sentences.
 - Managing personal vocabulary.
 - Exploring AI-generated learning information.
@@ -117,15 +119,21 @@ This architecture provides:
 
 The platform integrates with DeepL for initial translations of words and sentences.
 
-DeepL provides translation capabilities, while AI-powered services generate additional vocabulary information for language learning.
+Translation requests use the selected source and target languages, allowing users to work with different language combinations.
 
 ### AI Integration
 
-AI integration is used to generate structured learning content for vocabulary items, including meanings, parts of speech, contextual examples, and synonyms.
+AI integration is used to generate structured learning content for vocabulary items, including:
+- Word meanings and definitions.
+- Parts of speech.
+- Contextual usage examples.
+- Synonyms.
+
+This transforms a simple vocabulary list into a more comprehensive language learning resource.
 
 ## Database and Storage
 
-**PostgreSQL** is used as the primary relational database.
+**PostgreSQL** is used as the primary relational database for application data.
 
 **Azure Blob Storage** is used to store uploaded books and processed files.
 
@@ -168,9 +176,20 @@ Unit testing helps:
 - Improve maintainability and code quality.
 - Reduce the risk of introducing defects when extending existing functionality.
 
+## Development
+
+BooklyWorld is a personally developed project with a focus on backend engineering, distributed systems, and cloud architecture.
+
+The backend was designed and implemented independently, with AI assistance used to accelerate development.
+
+- **Backend:** Approximately 40% of the code was developed with AI assistance.
+- **Frontend:** Approximately 70% of the code was developed with AI assistance.
+
+AI tools are used as development accelerators, while architectural decisions, technical direction, and overall project design are driven by the developer.
+
 ## Project Goals
 
-BooklyWorld aims to make language learning more practical and engaging by combining reading, contextual translation, and AI-powered vocabulary enrichment in one platform.
+BooklyWorld aims to make language learning more practical and engaging by combining reading, multilingual translation, and AI-powered vocabulary enrichment in one platform.
 
 From a technical perspective, the project demonstrates the implementation of:
 
@@ -178,8 +197,12 @@ From a technical perspective, the project demonstrates the implementation of:
 - Event-driven communication with Azure Service Bus and MassTransit.
 - Asynchronous processing and independent service responsibilities.
 - AI integration for structured learning data generation.
+- Multilingual translation through an external API.
 - Real-time communication between backend and frontend.
 - Cloud-based application hosting and infrastructure on Microsoft Azure.
 - Unit testing and maintainable application design.
+- AI-assisted software development.
 
 ---
+
+**BooklyWorld — Learn languages through reading.**
